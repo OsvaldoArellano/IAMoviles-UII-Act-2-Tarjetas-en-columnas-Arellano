@@ -1,16 +1,13 @@
 # myapp
 
-A new Flutter project.
+# mi prompt a la AI
+ Lenguaje Dart Flutter, nivel principiante. La interfaz debe tener un AppBar rojo con el título 'La Casita de Papel' centrado y dos iconos a la derecha (lista y persona). El cuerpo debe consistir en una Columna alineada al inicio para que los elementos queden en la parte superior, pero centrados horizontalmente. Dentro de la columna, inserta 2 Filas, y en cada fila un contenedor de borde rojo. Cada contenedor debe tener: un numero grande centrado(0,9) en color negro y debajo de él un texto centrado (usuarios, productos) en color rojo. Hasta abajo  añade una Navbar con tres opciones (Inicio, Producto, Contacto) los elementos activos en rojo y los inactivos en bluegrey.Usa colores rojos y tipografía clara.
 
-## Getting Started
+## mi diseño
+![alt text](image-3.png)
 
-This project is a starting point for a Flutter application.
+## android
+![alt text](image-1.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## web
+![alt text](image-2.png)
